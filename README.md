@@ -1,16 +1,75 @@
-## Hi there 👋
+<!-- BANNER / HEADER -->
 
-<!--
-**Gabri3lFlorentino/Gabri3lFlorentino** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Gabriel Eduardo 👨‍💻</h1>
 
-Here are some ideas to get you started:
+<p align="center">
+  🎓 Ciência da Computação (UFG) • 💻 Back-end Java • 🔬 Heurística
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com/?color=7F3FBF&size=25&center=true&vCenter=true&width=600&lines=Desenvolvedor+Back-end+Java;Pesquisador+em+Heurística;Spring+Boot+%7C+Docker+%7C+APIs+REST;Sempre+aprendendo+algo+novo..." />
+</p>
+
+---
+
+## 🚀 Sobre mim
+
+* 🔭 Atualmente trabalho com desenvolvimento **Back-end**
+* 🌱 Estudando **Java, Spring Boot e JavaScript**
+* 🧠 Foco em **Heurísticas e resolução de problemas**
+* 😄 Pronomes: ele/dele
+
+---
+
+## 🧰 Tecnologias & Ferramentas
+
+<div align="center">
+
+![Java Specialist](https://img.shields.io/badge/Java%20Specialist-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+</div>
+
+---
+
+## 📊 Estatísticas do GitHub
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Gabriel-Flor3ntino&theme=dracula"/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Gabriel-Flor3ntino&theme=dracula"/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Gabriel-Flor3ntino&theme=dracula"/>
+
+</div>
+
+## 🌐 Conecte-se comigo
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/gabrieleduflorentino/" target="_blank">
+    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white">
+  </a>
+
+  <a href="mailto:contato.gabrielflorentino@gmail.com">
+    <img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white">
+  </a>
+</div>
+
+---
+
+## ⚡ Destaques
+
+* 💡 APIs REST com Java + Spring Boot
+* 🐳 Containerização com Docker
+* ⚙️ Arquitetura Back-end
+* 🧠 Pesquisa em Heurística
+
+---
+
+<p align="center">
+  💻 “Transformando lógica em soluções reais.”
+</p>
