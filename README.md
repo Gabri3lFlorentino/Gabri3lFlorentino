@@ -1,4 +1,4 @@
-<!-- BANNER / HEADER -->
+[<!-- BANNER / HEADER -->
 
 <h1 align="center">Gabriel Eduardo 👨‍💻</h1>
 
@@ -73,3 +73,4 @@
 <p align="center">
   💻 “Transformando lógica em soluções reais.”
 </p>
+](https://github.com/Gabri3lFlorentino)
